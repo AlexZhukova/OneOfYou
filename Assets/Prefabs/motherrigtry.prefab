@@ -148,15 +148,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 34.46
+      value: 57.34941
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.282
+      value: -0.59941
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -15.36
+      value: -43.2706
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -164,15 +164,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -307,7 +307,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 1f6a21175f015d043b0a6e83d376b6ce, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 1
@@ -549,8 +549,16 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  qteStages:
+  - dialogueData: {fileID: 11400000, guid: 52d69a5d20e63404aa025bf063f97978, type: 2}
+    qteType: 0
+    requiredItem: {fileID: 11400000, guid: eef5416b072957a4ebdcc2aaa56e69e4, type: 2}
+  - dialogueData: {fileID: 11400000, guid: 23d91cf70677ef54fb1fc007174f89fc, type: 2}
+    qteType: 2
+    requiredItem: {fileID: 11400000, guid: b6cefdd9e1e7d4c4da8f785fbd3f891a, type: 2}
   stoppingDistance: 2.48
   playerDead: 1
+  npcTalkedTo: 0
 --- !u!95 &1100763882162140508
 Animator:
   serializedVersion: 7
@@ -592,7 +600,7 @@ AudioSource:
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 169
   DopplerLevel: 1
   MinDistance: 5
   MaxDistance: 32.2

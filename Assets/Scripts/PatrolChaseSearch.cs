@@ -60,12 +60,14 @@ public class GuardAI : MonoBehaviour
     private Animator animator;
     public float stoppingDistance;
     public bool playerDead = true;
+    public int npcTalkedTo;
 
     public static List<GuardAI> guards = new List<GuardAI>();
 
     private void Awake()
     {
         guards.Add(this);
+        npcTalkedTo = 0;
     }
 
     void Start()
@@ -178,18 +180,38 @@ public class GuardAI : MonoBehaviour
             {
                 case Mode.Patrol:
                     onPatrolExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", true);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", false);
                     break;
                 case Mode.Chase:
                     onChaseExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", false);
+                    animator.SetBool("Chase", true);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", false);
                     break;
                 case Mode.Search:
                     onSearchExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", false);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", true);
+                    animator.SetBool("Idle", false);
                     break;
                 case Mode.Idle:
                     onIdleExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", false);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", true);
                     break;
                 case Mode.Wander:
                     onWanderExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", true);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", false);
                     break;
             }
             previousMode = mode;
@@ -223,6 +245,7 @@ public class GuardAI : MonoBehaviour
 
         agent.isStopped = false;
         agent.stoppingDistance = stoppingDistance;
+
 
         mode = Mode.Wander;
 
