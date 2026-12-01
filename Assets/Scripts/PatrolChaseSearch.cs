@@ -53,6 +53,7 @@ public class GuardAI : MonoBehaviour
 
 
     private NavMeshAgent agent;
+    private GameProgressManager gameProgressManager;
     private Transform player;
     private int patrolIndex = 0;
     private Vector3 lastKnownPosition;
@@ -74,6 +75,7 @@ public class GuardAI : MonoBehaviour
     {
         agent = GetComponent<NavMeshAgent>();
         animator = GetComponent<Animator>();
+        gameProgressManager = FindAnyObjectByType<GameProgressManager>();
 
         // Don't crash when no Player is placed (tag search can return null)
         GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
@@ -221,6 +223,11 @@ public class GuardAI : MonoBehaviour
     {
         playerDead = true;
 
+        if (gameProgressManager != null)
+        {
+            gameProgressManager.ResetProgress();
+        }
+
         CharacterController characterController = player.GetComponent<CharacterController>();
 
         if (characterController != null)
@@ -254,5 +261,32 @@ public class GuardAI : MonoBehaviour
             patrolIndex = (patrolIndex + 1) % patrolPoints.Length;
             agent.SetDestination(patrolPoints[patrolIndex].position);
         }
+        if (gameProgressManager != null)
+        {
+            gameProgressManager.RegisterCompletedMonster(this);
+        }
+    }
+    public void ResetGuard()
+    {
+        playerDead = true;
+
+        mode = Mode.Patrol;
+
+        agent.isStopped = false;
+        agent.stoppingDistance = stoppingDistance;
+
+        patrolIndex = 0;
+
+        if (patrolPoints.Length > 0)
+        {
+            agent.SetDestination(patrolPoints[patrolIndex].position);
+        }
+
+        animator.SetBool("Patrol", true);
+        animator.SetBool("Chase", false);
+        animator.SetBool("Search", false);
+        animator.SetBool("Idle", false);
+
+        Debug.Log("Monster reset: " + gameObject.name);
     }
 }
