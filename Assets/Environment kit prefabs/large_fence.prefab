@@ -18,7 +18,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f6fde43144874a14fa887477631414df, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -46.700005
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f6fde43144874a14fa887477631414df, type: 3}
       propertyPath: m_LocalRotation.w
@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: f6fde43144874a14fa887477631414df, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 86edb5451ee43e141bd2630a380e5458, type: 2}
+      objectReference: {fileID: 2100000, guid: 9ccb273532178284aba242cee0095ab4, type: 2}
     - target: {fileID: -7511558181221131132, guid: f6fde43144874a14fa887477631414df, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
@@ -59,6 +59,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f6fde43144874a14fa887477631414df, type: 3}
       propertyPath: m_Name
       value: large_fence
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f6fde43144874a14fa887477631414df, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -92,5 +96,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 300, y: 4.509264, z: 411.79453}
-  m_Center: {x: -150.5596, y: -0.00000011920929, z: -206.94426}
+  m_Size: {x: 29999.998, y: 41179.465, z: 450.9265}
+  m_Center: {x: -15056.022, y: -20694.432, z: 0.000007629396}

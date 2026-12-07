@@ -186,6 +186,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 572535381096271858, guid: 1bcdc9c8df239b84db8cf0d39a3fb34c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d7adf91ffb2c4a840bc28460cfab35dc, type: 2}
     - target: {fileID: 864672757750691195, guid: 1bcdc9c8df239b84db8cf0d39a3fb34c, type: 3}
       propertyPath: m_Name
       value: Kid_rigged
@@ -256,6 +260,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Untagged
       objectReference: {fileID: 0}
+    - target: {fileID: -1526964690268444965, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 498bba46e02aaec4e87b4f382d8b89ef, type: 2}
     - target: {fileID: -516098083770646512, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
       propertyPath: m_Name
       value: cape
@@ -288,6 +296,10 @@ PrefabInstance:
       propertyPath: m_ApplyRootMotion
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8417361359673230750, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 498bba46e02aaec4e87b4f382d8b89ef, type: 2}
     m_RemovedComponents:
     - {fileID: 5866666021909216657, guid: db83fd1269cb2874383bd40854bf780e, type: 3}
     m_RemovedGameObjects:
@@ -489,7 +501,7 @@ NavMeshAgent:
   m_GameObject: {fileID: 8063181849639174023}
   m_Enabled: 1
   m_AgentTypeID: 0
-  m_Radius: 0.5
+  m_Radius: 1.52
   m_Speed: 3.5
   m_Acceleration: 8.23
   avoidancePriority: 50
