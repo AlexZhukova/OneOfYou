@@ -45,13 +45,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 6418180475301049370, guid: 3257f80b8c5652e41b826eff1aafe201, type: 2}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.241
   m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 214
+  Priority: 128
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -245,7 +245,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
+  m_RenderPostProcessing: 1
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -441,7 +441,7 @@ MonoBehaviour:
   crouchRunSpeed: 5
   lookSpeed: 2
   crouchHeight: 0.5
-  standingHeight: 2
+  standingHeight: 1
   playerCamera: {fileID: 7545619728883632624}
   gravity: -9.81
   jumpHeight: 1
@@ -458,13 +458,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 6418180475301049370, guid: 1acb025d7e79b4c42b813ab58cc59323, type: 2}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.476
   m_Pitch: 1
   Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 90
+  Priority: 122
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
