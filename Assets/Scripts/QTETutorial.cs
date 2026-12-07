@@ -16,6 +16,7 @@ public class QTETutorial : MonoBehaviour
     [SerializeField] private float interactionRange = 2f;
 
     private Transform player;
+    private bool tutorialStarted = false;
 
     private void Start()
     {
@@ -33,6 +34,9 @@ public class QTETutorial : MonoBehaviour
         if (player == null || Time.timeScale == 0f)
             return;
 
+        if (tutorialStarted)
+            return;
+
         if (bodyPartQTEManager != null &&
             bodyPartQTEManager.IsQTEActive)
             return;
@@ -44,8 +48,7 @@ public class QTETutorial : MonoBehaviour
         float distance = Vector3.Distance(
             transform.position, player.position);
 
-        if (distance <= interactionRange &&
-            Input.GetKeyDown(KeyCode.E))
+        if (distance <= interactionRange)
         {
             StartTutorial();
         }
@@ -63,6 +66,8 @@ public class QTETutorial : MonoBehaviour
         if (tutorialType == TutorialType.Face &&
             faceQTEManager == null)
             return;
+
+        tutorialStarted = true;
 
         PlayerMovement playerMovement =
             player.GetComponent<PlayerMovement>();

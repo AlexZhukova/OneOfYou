@@ -244,6 +244,17 @@ public class FaceQTEManager : MonoBehaviour
         {
             tutorialMode = false;
 
+            if (success)
+            {
+                TutorialProgressManager tutorialProgress =
+                    FindAnyObjectByType<TutorialProgressManager>();
+
+                if (tutorialProgress != null)
+                {
+                    tutorialProgress.CompleteFaceTutorial();
+                }
+            }
+
             PlayerMovement playerMovement =
                 FindAnyObjectByType<PlayerMovement>();
 

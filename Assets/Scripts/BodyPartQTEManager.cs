@@ -160,6 +160,13 @@ public class BodyPartQTEManager : MonoBehaviour
 
                 Debug.Log("Tutorial QTE completed!");
 
+                TutorialProgressManager tutorialProgress = FindAnyObjectByType<TutorialProgressManager>();
+
+                if (tutorialProgress != null)
+                {
+                    tutorialProgress.CompleteClassicTutorial();
+                }
+
                 qtePanel.SetActive(false);
                 ClearBodyParts();
 
