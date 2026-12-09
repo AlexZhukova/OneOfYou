@@ -13,6 +13,7 @@ public class GameProgressManager : MonoBehaviour
     private HashSet<GuardAI> completedMonsters = new();
 
     private bool gameCompleted = false;
+    public GameObject character;
 
     public void RegisterCompletedMonster(GuardAI monster)
     {
@@ -37,6 +38,12 @@ public class GameProgressManager : MonoBehaviour
             Debug.Log("All monsters completed!");
 
             onAllMonstersCompleted?.Invoke();
+
+            if (character != null)
+            {
+                character.SetActive(true);
+                character.GetComponent<Animator>().SetBool("EndingTrigger", true);
+            }
         }
     }
 
