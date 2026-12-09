@@ -10,11 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.60402
+      value: 0.60402006
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.60402
+      value: 0.60402006
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
       propertyPath: m_LocalScale.z
@@ -22,15 +22,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 57.49
+      value: -11.68848
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -10.1
+      value: -14.76359
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -27.196
+      value: -28.284159
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -64,6 +64,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: Dude-monster
       objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -23.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.19
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6724453
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.034662396
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7386611
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.031553417
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 5.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 95.397
+      objectReference: {fileID: 0}
+    - target: {fileID: 5330758229539703688, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0.505
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -86,11 +126,11 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8520251336824719645}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Avatar: {fileID: 9000000, guid: a8d65ba901564f440b864d55a5c004fb, type: 3}
+  m_Controller: {fileID: 9100000, guid: 7996a131f4a7c60468288b79657bd7fc, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
-  m_ApplyRootMotion: 0
+  m_ApplyRootMotion: 1
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 0
