@@ -141,6 +141,7 @@ GameObject:
   - component: {fileID: 7545619728883632624}
   - component: {fileID: 5617882759818218681}
   - component: {fileID: 2543532919599278694}
+  - component: {fileID: 8735011272675109395}
   m_Layer: 0
   m_Name: Camera
   m_TagString: MainCamera
@@ -266,6 +267,29 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!164 &8735011272675109395
+AudioReverbFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4417734455530256733}
+  m_Enabled: 1
+  m_DryLevel: 0
+  m_Room: 0
+  m_RoomHF: 0
+  m_DecayTime: 1
+  m_DecayHFRatio: 0.5
+  m_ReflectionsLevel: -10000
+  m_ReverbLevel: 0
+  m_ReverbDelay: 0.04
+  m_Diffusion: 100
+  m_Density: 100
+  m_HFReference: 5000
+  m_RoomLF: 0
+  m_LFReference: 250
+  m_ReflectionsDelay: 0
+  m_ReverbPreset: 27
 --- !u!1 &4477288833543630859
 GameObject:
   m_ObjectHideFlags: 0
@@ -359,7 +383,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4477288833543630859}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -435,16 +459,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   controlsLocked: 0
-  moveSpeed: 5
-  runSpeed: 10
-  crouchSpeed: 2.5
-  crouchRunSpeed: 5
-  lookSpeed: 2
+  moveSpeed: 4
+  runSpeed: 8
+  crouchSpeed: 2
+  crouchRunSpeed: 4
+  lookSpeed: 2.5
   crouchHeight: 0.5
   standingHeight: 1
   playerCamera: {fileID: 7545619728883632624}
   gravity: -9.81
-  jumpHeight: 1
+  jumpHeight: 1.5
 --- !u!82 &732954246110694112
 AudioSource:
   m_ObjectHideFlags: 0
@@ -588,13 +612,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 6418180475301049370, guid: 1bb0a90274a39b64d90858002e427119, type: 2}
   m_PlayOnAwake: 0
-  m_Volume: 0.553
+  m_Volume: 0.445
   m_Pitch: 1
   Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 191
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
