@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4ec60f2196470543b9eae966c8ec55f, type: 3}
+  m_Name: GuardDialogueSecond
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  nodes:
+  - monsterText: Oops! Sorry for lashing out on you, dearie, it is not you I would like to kill!
+    answers:
+    - answerText: 'It''s cool '
+      nextNodeIndex: 1
+    - answerText: Why do you hate him so much?
+      nextNodeIndex: 1
+  - monsterText: Don't even want to remember that! That guy just left me alone with two little critters to feed...
+    answers:
+    - answerText: ...
+      nextNodeIndex: 2
+  - monsterText: Wait a second, now that I had good look at you-...
+    answers:
+    - answerText: 'What''s up? '
+      nextNodeIndex: 3
+  - monsterText: You absolutely lack sence of style!
+    answers:
+    - answerText: 'What''s wrong with it? '
+      nextNodeIndex: -1
+    - answerText: 'Now that''s just nonsense, look-... '
+      nextNodeIndex: -1
+  successMonsterText: Oh... You're fine. See you around.
+  successPlayerAnswer: I told you

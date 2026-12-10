@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 5963147811434052229}
   - component: {fileID: 2915747702117379388}
   - component: {fileID: 8006788135380006039}
+  - component: {fileID: 2836681101166822579}
   m_Layer: 0
   m_Name: bodypart-horns
   m_TagString: Untagged
@@ -44,7 +45,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7839413611656605750}
-  m_Mesh: {fileID: 1214283939097084530, guid: 47e0a4fd23766c44bb4bcbab43f5fae6, type: 3}
+  m_Mesh: {fileID: 1214283939097084530, guid: 7a7c5dd9bad8bf84baeaa0fb3022f0c3, type: 3}
 --- !u!23 &2304389778204204925
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -70,7 +71,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 86f99a8910d023b4e833584519098dc9, type: 2}
+  - {fileID: 2100000, guid: b95fcb8a5d14bd04990ed0d1ec459e19, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -128,6 +129,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bodypart
   itemData: {fileID: 11400000, guid: 5f0a4a709d8073443bfffbbc43beeacc, type: 2}
+  onCollected:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!108 &2915747702117379388
 Light:
   m_ObjectHideFlags: 0
@@ -222,3 +238,18 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!114 &2836681101166822579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7839413611656605750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0357c699f8a8514a947ba6cb49becb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatingItem
+  rotationSpeed: 45
+  floatHeight: 0.2
+  floatSpeed: 2

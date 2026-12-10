@@ -53,6 +53,7 @@ public class GuardAI : MonoBehaviour
 
 
     private NavMeshAgent agent;
+    private GameProgressManager gameProgressManager;
     private Transform player;
     private int patrolIndex = 0;
     private Vector3 lastKnownPosition;
@@ -60,18 +61,21 @@ public class GuardAI : MonoBehaviour
     private Animator animator;
     public float stoppingDistance;
     public bool playerDead = true;
+    public int npcTalkedTo;
 
     public static List<GuardAI> guards = new List<GuardAI>();
 
     private void Awake()
     {
         guards.Add(this);
+        npcTalkedTo = 0;
     }
 
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
         animator = GetComponent<Animator>();
+        gameProgressManager = FindAnyObjectByType<GameProgressManager>();
 
         // Don't crash when no Player is placed (tag search can return null)
         GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
@@ -158,13 +162,16 @@ public class GuardAI : MonoBehaviour
                 onIdleExtraEvent?.Invoke();
                 break;
             case Mode.Wander:
-                patrolIndex = (patrolIndex + 1) % patrolPoints.Length; // Patrol points are used for wandering as well, doesn't see the player
-                agent.SetDestination(patrolPoints[patrolIndex].position);
+                if (arrived)
+                {
+                    patrolIndex = (patrolIndex + 1) % patrolPoints.Length;
+                    agent.SetDestination(patrolPoints[patrolIndex].position);
+                }
+
                 animator.SetBool("Patrol", true);
                 animator.SetBool("Chase", false);
                 animator.SetBool("Search", false);
                 animator.SetBool("Idle", false);
-                onWanderExtraEvent?.Invoke();
                 break;
         }
 
@@ -175,18 +182,38 @@ public class GuardAI : MonoBehaviour
             {
                 case Mode.Patrol:
                     onPatrolExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", true);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", false);
                     break;
                 case Mode.Chase:
                     onChaseExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", false);
+                    animator.SetBool("Chase", true);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", false);
                     break;
                 case Mode.Search:
                     onSearchExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", false);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", true);
+                    animator.SetBool("Idle", false);
                     break;
                 case Mode.Idle:
                     onIdleExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", false);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", true);
                     break;
                 case Mode.Wander:
                     onWanderExtraEvent?.Invoke();
+                    animator.SetBool("Patrol", true);
+                    animator.SetBool("Chase", false);
+                    animator.SetBool("Search", false);
+                    animator.SetBool("Idle", false);
                     break;
             }
             previousMode = mode;
@@ -195,6 +222,11 @@ public class GuardAI : MonoBehaviour
     public void DialogueFailed()
     {
         playerDead = true;
+
+        if (gameProgressManager != null)
+        {
+            gameProgressManager.ResetProgress();
+        }
 
         CharacterController characterController = player.GetComponent<CharacterController>();
 
@@ -221,6 +253,40 @@ public class GuardAI : MonoBehaviour
         agent.isStopped = false;
         agent.stoppingDistance = stoppingDistance;
 
+
         mode = Mode.Wander;
+
+        if (patrolPoints.Length > 0)
+        {
+            patrolIndex = (patrolIndex + 1) % patrolPoints.Length;
+            agent.SetDestination(patrolPoints[patrolIndex].position);
+        }
+        if (gameProgressManager != null)
+        {
+            gameProgressManager.RegisterCompletedMonster(this);
+        }
+    }
+    public void ResetGuard()
+    {
+        playerDead = true;
+
+        mode = Mode.Patrol;
+
+        agent.isStopped = false;
+        agent.stoppingDistance = stoppingDistance;
+
+        patrolIndex = 0;
+
+        if (patrolPoints.Length > 0)
+        {
+            agent.SetDestination(patrolPoints[patrolIndex].position);
+        }
+
+        animator.SetBool("Patrol", true);
+        animator.SetBool("Chase", false);
+        animator.SetBool("Search", false);
+        animator.SetBool("Idle", false);
+
+        Debug.Log("Monster reset: " + gameObject.name);
     }
 }
