@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 7bf9f8e7a15cee84fa2dffddbdb069e9
+guid: 7560ce97190db7644a47b68501a0c94e
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
@@ -106,7 +106,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 0
+  avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0

@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: acf25fcd2c1d7dc40a95f9090b553245, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -62.82548
+      value: 106.45338
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: acf25fcd2c1d7dc40a95f9090b553245, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -11.227206
+      value: -87.98168
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: acf25fcd2c1d7dc40a95f9090b553245, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -63.088013
+      value: 4.749303
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: acf25fcd2c1d7dc40a95f9090b553245, type: 3}
       propertyPath: m_LocalRotation.w
@@ -51,6 +51,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: acf25fcd2c1d7dc40a95f9090b553245, type: 3}
       propertyPath: m_Name
       value: half_wall
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: acf25fcd2c1d7dc40a95f9090b553245, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
