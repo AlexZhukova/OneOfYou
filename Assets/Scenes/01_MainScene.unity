@@ -4389,7 +4389,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 871448239}
+      - m_Target: {fileID: 1734666817}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -141684,6 +141684,26 @@ PrefabInstance:
     - target: {fileID: 4477288833543630859, guid: 04bcd395252cd4843959c8d27c3d65e0, type: 3}
       propertyPath: m_Name
       value: Cube (player placeholder) (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5139691071308372024, guid: 04bcd395252cd4843959c8d27c3d65e0, type: 3}
+      propertyPath: runSpeed
+      value: 5.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 5139691071308372024, guid: 04bcd395252cd4843959c8d27c3d65e0, type: 3}
+      propertyPath: lookSpeed
+      value: 2.13
+      objectReference: {fileID: 0}
+    - target: {fileID: 5139691071308372024, guid: 04bcd395252cd4843959c8d27c3d65e0, type: 3}
+      propertyPath: moveSpeed
+      value: 3.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 5139691071308372024, guid: 04bcd395252cd4843959c8d27c3d65e0, type: 3}
+      propertyPath: jumpHeight
+      value: 1.16
+      objectReference: {fileID: 0}
+    - target: {fileID: 5139691071308372024, guid: 04bcd395252cd4843959c8d27c3d65e0, type: 3}
+      propertyPath: crouchSpeed
+      value: 1.69
       objectReference: {fileID: 0}
     - target: {fileID: 5344804967061470400, guid: 04bcd395252cd4843959c8d27c3d65e0, type: 3}
       propertyPath: m_LocalPosition.x
